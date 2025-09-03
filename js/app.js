@@ -26,9 +26,7 @@ const obtenerTarea =(e)=>{
     formulario.reset()
     
 }
-const borrarTarea=()=>{
-    li.classList.remove()
-}
+
 
 const formulario = document.getElementById('formTarea')
 const eliminar = document.querySelector('.btn-danger')
@@ -36,4 +34,4 @@ const li = document.querySelector('li')
 
 
 formulario.addEventListener('submit', obtenerTarea)
-eliminar.addEventListener('click', borrarTarea)
+
