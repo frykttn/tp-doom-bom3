@@ -11,7 +11,7 @@ const obtenerTarea =(e)=>{
     const li = document.createElement('li')
     const botonEliminar = document.createElement('button')
     const i = document.createElement('i')
-    li.className = 'list-group-item d-flex'
+    li.className = 'list-group-item list-group-item-info d-flex'
     li.textContent = input
     botonEliminar.className = "btn btn-danger ms-auto"
     botonEliminar.type = "button"
